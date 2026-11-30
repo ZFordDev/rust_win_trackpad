@@ -16,12 +16,12 @@ repaint OFF. I'm still testing the behaviour, and other devices need testing too
 The short [findings and release notes](docs/findings.md) cover what passed and
 what's still open. This first version requires Rust 1.95.
 
-> [!IMPORTANT]
-> This is hopefully a temporary repository addressing one tiny issue in a very specific place.
+> [!NOTE]
+> **Status: Archived (against my better judgment)**
 >
-> I'm preparing fixes for **winit** and **egui**, but they're still being tested.
-> Once I'm happy with the fix, I'll open the upstream pull requests. Hopefully
-> it can eventually land there and make this crate unnecessary.
+> Someone pushed a quick band-aid fix to `egui`, the issue got closed, and that's what's shipping in the next release. Turns out "good enough to close the ticket" beats "actually solving the underlying Win32 input problem" so here we are.
+>
+> Rather than torch all the Win32, `qtbase`, `winit`, and `egui` digging I did to build a proper fix, I'm leaving this archived as a monument to over engineering a tiny edge case. If the upstream workaround inevitably falls over for someone and there's actual interest in doing it properly, I'll dust it off. Until then, enjoy the band-aid.
 
 ## Why does this exist?
 
